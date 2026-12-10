@@ -53,7 +53,7 @@ rules that were previously wrong there.
 
 ### 3. Trash
 
-Keep `trash` 5.2.6. Its Linux backend implements FreeDesktop Trash without sudo
+Keep the `trash` crate (version pinned in `Cargo.toml`). Its Linux backend implements FreeDesktop Trash without sudo
 ([crate docs](https://docs.rs/trash/latest/trash/)). Holla remains an unprivileged
 interactive tool and never silently substitutes permanent deletion.
 
